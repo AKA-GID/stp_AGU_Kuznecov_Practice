@@ -6,6 +6,8 @@
 
 | Ветка | Тема | Материалы |
 |---|---|---|
+| `Practice_one` | `book.cpp` |
+| [`Practice_one`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_one) | Базовый класс `Book`, валидация, исключения, выдача и возврат | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_two`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_two) | Проверка данных `Book`, свободные функции, принцип единственной ответственности | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_three`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_three) | Передача объектов по значению, ссылке и указателю | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_four`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_four) | Наследование `RareBook` от `Book` | `Readme.md`, `Уточнение к работе.md` |
@@ -36,7 +38,7 @@ cd stp_AGU_Kuznecov_Practice
 git switch Practice_six
 ```
 
-Вместо `Practice_six` укажите нужную ветку: `Practice_two`, `Practice_three`, `Practice_four`, `Practice_five` или `Practice_six`. Ветка `main` содержит этот обзор; исходники практических находятся в соответствующих ветках. Команда `git switch` переключает уже склонированную папку на выбранную работу.
+Вместо `Practice_six` укажите нужную ветку: `Practice_one`, `Practice_two`, `Practice_three`, `Practice_four`, `Practice_five` или `Practice_six`. Ветка `main` содержит этот обзор; исходники практических находятся в соответствующих ветках. Команда `git switch` переключает уже склонированную папку на выбранную работу.
 
 ### 3. Запуск в VS Code
 
@@ -97,4 +99,4 @@ g++ -std=c++17 -Wall -Wextra -pedantic vector2d.cpp tests.cpp -o practice_tests
 ./practice_tests
 ```
 
-В командах для веток `Practice_two` и `Practice_three` используйте `Book.cpp Book_utils.cpp tests.cpp`; для `Practice_four` — `book.cpp rarebook.cpp tests.cpp`; для `Practice_five` — `Book.cpp ebook.cpp tests.cpp`. На Windows в PowerShell запускайте собранные программы как `.\practice_tests.exe`. В macOS вместо `g++` можно написать `clang++`.
+Для ветки `Practice_one` используйте `book.cpp tests.cpp`. В командах для веток `Practice_two` и `Practice_three` используйте `Book.cpp Book_utils.cpp tests.cpp`; для `Practice_four` — `book.cpp rarebook.cpp tests.cpp`; для `Practice_five` — `Book.cpp ebook.cpp tests.cpp`. На Windows в PowerShell запускайте собранные программы как `.\practice_tests.exe`. В macOS вместо `g++` можно написать `clang++`.
