@@ -4,21 +4,29 @@
 
 Каждая практическая находится в отдельной ветке. Открой ветку, чтобы увидеть её исходный код, задание и пояснения.
 
-| Ветка | Тема | Материалы |
-|---|---|---|
-| [`Practice_one`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_one) | Базовый класс `Book`, валидация, исключения, выдача и возврат | `Readme.md`, `Уточнение к работе.md` |
-| [`Practice_two`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_two) | Проверка данных `Book`, свободные функции, принцип единственной ответственности | `Readme.md`, `Уточнение к работе.md` |
-| [`Practice_three`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_three) | Передача объектов по значению, ссылке и указателю | `Readme.md`, `Уточнение к работе.md` |
-| [`Practice_four`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_four) | Наследование `RareBook` от `Book` | `Readme.md`, `Уточнение к работе.md` |
-| [`Practice_five`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_five) | `Ebook`, полиморфизм и принцип подстановки Лисков | `Readme.md`, `Уточнение к работе.md` |
-| [`Practice_six`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_six) | `Vector2D`, перегрузка методов и операторов | `Readme.md`, `Уточнение к работе.md` |
-| [`Practice_nine`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_nine) | Итераторы и алгоритмы STL, функторы, лямбды, поиск и удаление | `Readme.md`, `Уточнение к работе.md` |
+| № | Ветка | Тема | Задание и пояснения | Подробный разбор |
+|---|---|---|---|---|
+| 1 | [`Practice_one`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_one) | Базовый Book, валидация, исключения, выдача и возврат | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_one/Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_one/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.md) | — |
+| 2 | [`Practice_two`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_two) | Сеттеры с проверкой, свободные функции и SRP | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_two/Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_two/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.md) | — |
+| 3 | [`Practice_three`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_three) | Передача по значению, ссылке и указателю | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_three/Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_three/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.md) | — |
+| 4 | [`Practice_four`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_four) | Наследование RareBook от Book | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_four/Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_four/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.md) | — |
+| 5 | [`Practice_five`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_five) | Ebook, виртуальные методы и LSP | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_five/Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_five/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.md) | [Разбор кода и теория](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_five/DETAILED_ANALYSIS.md) |
+| 6 | [`Practice_six`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_six) | Vector2D, формулы, перегрузка методов и операторов | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_six/Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_six/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.md) | [Разбор кода и теория](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_six/DETAILED_ANALYSIS.md) |
+| 7 | [`Practice_seven`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_seven) | Потоковый вывод, Vector3D, абстрактные фигуры и деструкторы | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_seven/README.MD) | [Разбор кода и теория](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_seven/DETAILED_ANALYSIS.md) |
+| 8 | [`Practice_eight`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_eight) | C-массив, std::array, std::vector и Library | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_eight/Practice_eight_Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_eight/Practice_eight_Notes.md) | [Разбор кода и теория](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_eight/DETAILED_ANALYSIS.md) |
+| 9 | [`Practice_nine`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_nine) | Итераторы, алгоритмы STL, функторы и лямбды | [Задание](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_nine/Readme.md) · [Пояснения](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_nine/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5.md) | [Разбор кода и теория](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/blob/Practice_nine/DETAILED_ANALYSIS.md) |
+
+Для практических **№5–9** подготовлены новые подробные Markdown-разборы: таблицы по строкам, исходники с нумерацией, формулы с примерами, устройство памяти, принципы проектирования, ограничения и вопросы для защиты. В каждом разборе ссылки на код закреплены за конкретным коммитом.
+
+[Общий справочник C++ к №5–9](CPP_REFERENCE.md): синтаксис, ссылки и указатели, const, конструирование, время жизни, RAII, копирование и перемещение, исключения, SOLID и паттерны.
 
 ## Проверки
 
-В каждой ветке есть отдельный `tests.cpp` и workflow в `.github/workflows/`. GitHub Actions собирает демонстрационную программу и тесты, запускает их и показывает вывод в логах. Тесты печатают строки `[PASS]`; при ошибке завершаются ненулевым кодом, поэтому workflow отмечается как неуспешный.
+В ветках `Practice_one`–`Practice_six`, `Practice_eight` и `Practice_nine` есть отдельный `tests.cpp` и workflow в `.github/workflows/`. GitHub Actions собирает демонстрационную программу и тесты отдельно, запускает их и показывает вывод в логах. Тесты печатают `[PASS]`; при ошибке возвращают ненулевой код, поэтому проверка отмечается как неуспешная.
 
-Открой раздел **Actions** репозитория, чтобы посмотреть сборку и вывод для конкретной ветки.
+В `Practice_seven` пока нет отдельного `tests.cpp` и workflow: там собирается и запускается демонстрационная программа. Команда сборки указана ниже; математические ожидания и ограничения проверки описаны в подробном разборе.
+
+Открой раздел [Actions](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/actions), чтобы посмотреть сборку и вывод для выбранной ветки.
 
 ## Как скачать и запустить проект
 
@@ -38,7 +46,7 @@ cd stp_AGU_Kuznecov_Practice
 git switch Practice_six
 ```
 
-Вместо `Practice_six` укажите нужную ветку: `Practice_one`, `Practice_two`, `Practice_three`, `Practice_four`, `Practice_five`, `Practice_six` или `Practice_nine`. Ветка `main` содержит этот обзор; исходники практических находятся в соответствующих ветках. Команда `git switch` переключает уже склонированную папку на выбранную работу.
+Вместо `Practice_six` укажите любую ветку из таблицы №1–9: от `Practice_one` до `Practice_nine` с соответствующим английским числительным. Ветка `main` содержит обзор и общий справочник; исходники и подробные разборы находятся в ветках работ. Команда `git switch` переключает уже склонированную папку на выбранную работу.
 
 ### 3. Запуск в VS Code
 
@@ -80,25 +88,47 @@ git switch Practice_six
 
 Для каждой практической берите `main.cpp` и перечисленные файлы реализации из корня выбранной ветки:
 
-| Ветка | Файлы реализации |
-|---|---|
-| `Practice_one` | `book.cpp` |
-| `Practice_two` | `Book.cpp`, `Book_utils.cpp` |
-| `Practice_three` | `Book.cpp`, `Book_utils.cpp` |
-| `Practice_four` | `book.cpp`, `rarebook.cpp` |
-| `Practice_five` | `Book.cpp`, `ebook.cpp` |
-| `Practice_six` | `vector2d.cpp` |
-| `Practice_nine` | `book.cpp`, `library.cpp` |
+| № | Ветка | Файлы реализации |
+|---|---|---|
+| 1 | `Practice_one` | `book.cpp` |
+| 2 | `Practice_two` | `Book.cpp`, `Book_utils.cpp` |
+| 3 | `Practice_three` | `Book.cpp`, `Book_utils.cpp` |
+| 4 | `Practice_four` | `Book.cpp`, `Book_utils.cpp`, `rarebook.cpp` |
+| 5 | `Practice_five` | `Book.cpp`, `ebook.cpp` |
+| 6 | `Practice_six` | `vector2d.cpp` |
+| 7 | `Practice_seven` | `vector2d.cpp`, `vector3d.cpp`, `shape.cpp`, `circle.cpp`, `rectangle.cpp`, `triangle.cpp` |
+| 8 | `Practice_eight` | `Book.cpp`, `library.cpp` |
+| 9 | `Practice_nine` | `book.cpp`, `library.cpp` |
 
 Имена файлов учитывают регистр букв. В ветках, где файлы названы с заглавной буквы, используйте именно `Book.cpp` и `Book_utils.cpp`.
 
 ### Запуск тестов из терминала
 
-Тесты находятся в `tests.cpp` и собираются отдельно от демонстрационной программы. Например, в шестой практике:
+В ветках с тестами они находятся в `tests.cpp` и собираются отдельно от демонстрационной программы. Например, в шестой практике:
 
 ```bash
 g++ -std=c++17 -Wall -Wextra -pedantic vector2d.cpp tests.cpp -o practice_tests
 ./practice_tests
 ```
 
-Для ветки `Practice_one` используйте `book.cpp tests.cpp`. В командах для веток `Practice_two` и `Practice_three` используйте `Book.cpp Book_utils.cpp tests.cpp`; для `Practice_four` — `book.cpp rarebook.cpp tests.cpp`; для `Practice_five` — `Book.cpp ebook.cpp tests.cpp`. Для `Practice_nine` используйте `book.cpp library.cpp tests.cpp`. На Windows в PowerShell запускайте собранные программы как `.\practice_tests.exe`. В macOS вместо `g++` можно написать `clang++`.
+Для любой ветки с `tests.cpp` берите те же файлы реализации из таблицы, а `main.cpp` заменяйте на `tests.cpp`. Например, для №8 используйте `Book.cpp library.cpp tests.cpp`, для №9 — `book.cpp library.cpp tests.cpp`. В №7 отдельного тестового файла пока нет.
+
+На Windows в PowerShell запускайте собранные программы как `.\practice_tests.exe`. В macOS вместо `g++` можно написать `clang++`.
+
+### Пример полного запуска практической №9
+
+```bash
+git switch Practice_nine
+g++ -std=c++17 -Wall -Wextra -pedantic book.cpp library.cpp main.cpp -o practice_demo
+./practice_demo
+g++ -std=c++17 -Wall -Wextra -pedantic book.cpp library.cpp tests.cpp -o practice_tests
+./practice_tests
+```
+
+### Пример запуска практической №7
+
+```bash
+git switch Practice_seven
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp vector2d.cpp vector3d.cpp shape.cpp circle.cpp rectangle.cpp triangle.cpp -o practice_demo
+./practice_demo
+```
