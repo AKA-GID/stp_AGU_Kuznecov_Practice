@@ -6,13 +6,13 @@
 
 | Ветка | Тема | Материалы |
 |---|---|---|
-| `Practice_one` | `book.cpp` |
 | [`Practice_one`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_one) | Базовый класс `Book`, валидация, исключения, выдача и возврат | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_two`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_two) | Проверка данных `Book`, свободные функции, принцип единственной ответственности | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_three`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_three) | Передача объектов по значению, ссылке и указателю | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_four`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_four) | Наследование `RareBook` от `Book` | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_five`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_five) | `Ebook`, полиморфизм и принцип подстановки Лисков | `Readme.md`, `Уточнение к работе.md` |
 | [`Practice_six`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_six) | `Vector2D`, перегрузка методов и операторов | `Readme.md`, `Уточнение к работе.md` |
+| [`Practice_nine`](https://github.com/AKA-GID/stp_AGU_Kuznecov_Practice/tree/Practice_nine) | Итераторы и алгоритмы STL, функторы, лямбды, поиск и удаление | `Readme.md`, `Уточнение к работе.md` |
 
 ## Проверки
 
@@ -38,7 +38,7 @@ cd stp_AGU_Kuznecov_Practice
 git switch Practice_six
 ```
 
-Вместо `Practice_six` укажите нужную ветку: `Practice_one`, `Practice_two`, `Practice_three`, `Practice_four`, `Practice_five` или `Practice_six`. Ветка `main` содержит этот обзор; исходники практических находятся в соответствующих ветках. Команда `git switch` переключает уже склонированную папку на выбранную работу.
+Вместо `Practice_six` укажите нужную ветку: `Practice_one`, `Practice_two`, `Practice_three`, `Practice_four`, `Practice_five`, `Practice_six` или `Practice_nine`. Ветка `main` содержит этот обзор; исходники практических находятся в соответствующих ветках. Команда `git switch` переключает уже склонированную папку на выбранную работу.
 
 ### 3. Запуск в VS Code
 
@@ -82,11 +82,13 @@ git switch Practice_six
 
 | Ветка | Файлы реализации |
 |---|---|
+| `Practice_one` | `book.cpp` |
 | `Practice_two` | `Book.cpp`, `Book_utils.cpp` |
 | `Practice_three` | `Book.cpp`, `Book_utils.cpp` |
 | `Practice_four` | `book.cpp`, `rarebook.cpp` |
 | `Practice_five` | `Book.cpp`, `ebook.cpp` |
 | `Practice_six` | `vector2d.cpp` |
+| `Practice_nine` | `book.cpp`, `library.cpp` |
 
 Имена файлов учитывают регистр букв. В ветках, где файлы названы с заглавной буквы, используйте именно `Book.cpp` и `Book_utils.cpp`.
 
@@ -99,4 +101,4 @@ g++ -std=c++17 -Wall -Wextra -pedantic vector2d.cpp tests.cpp -o practice_tests
 ./practice_tests
 ```
 
-Для ветки `Practice_one` используйте `book.cpp tests.cpp`. В командах для веток `Practice_two` и `Practice_three` используйте `Book.cpp Book_utils.cpp tests.cpp`; для `Practice_four` — `book.cpp rarebook.cpp tests.cpp`; для `Practice_five` — `Book.cpp ebook.cpp tests.cpp`. На Windows в PowerShell запускайте собранные программы как `.\practice_tests.exe`. В macOS вместо `g++` можно написать `clang++`.
+Для ветки `Practice_one` используйте `book.cpp tests.cpp`. В командах для веток `Practice_two` и `Practice_three` используйте `Book.cpp Book_utils.cpp tests.cpp`; для `Practice_four` — `book.cpp rarebook.cpp tests.cpp`; для `Practice_five` — `Book.cpp ebook.cpp tests.cpp`. Для `Practice_nine` используйте `book.cpp library.cpp tests.cpp`. На Windows в PowerShell запускайте собранные программы как `.\practice_tests.exe`. В macOS вместо `g++` можно написать `clang++`.
