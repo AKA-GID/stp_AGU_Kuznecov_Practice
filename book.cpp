@@ -1,4 +1,4 @@
-#include "Book.h"
+#include "book.h"
 
 #include <stdexcept>
 #include <utility>
@@ -35,4 +35,20 @@ int Book::pages() const {
 std::string Book::description() const {
     return title_ + " by " + author_ + " (" + std::to_string(year_) +
            ", " + std::to_string(pages_) + " pages)";
+}
+
+bool Book::isAvailable() const {
+    return is_available_;
+}
+
+void Book::checkout() {
+    is_available_ = false;
+}
+
+void Book::returnBook() {
+    is_available_ = true;
+}
+
+bool compareByYear(const Book& a, const Book& b) {
+    return a.year() < b.year();
 }

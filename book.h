@@ -12,12 +12,18 @@ public:
     int year() const;
     int pages() const;
     std::string description() const;
+    bool isAvailable() const;
+    void checkout();
+    void returnBook();
 
 private:
     std::string title_;
     std::string author_;
     int year_;
     int pages_;
+    bool is_available_ = true;
 };
+
+bool compareByYear(const Book& a, const Book& b);
 
 #endif // BOOK_H
